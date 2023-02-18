@@ -1,4 +1,4 @@
-Due to the many updates and new forms of installation this will be broken into three portions. Furthermore, there will only be documentation will be on github installations.
+Due to the many updates and new forms of installation, this will be broken into three portions. Furthermore, there will only be documentation will be on GitHub installations.
 
 
 
@@ -13,7 +13,7 @@ Due to the many updates and new forms of installation this will be broken into t
 
 To install from the GUI, follow these steps:
 
-1. Select option 9 from the menu. (Note: older versions do not include an option 9 in the list)
+1. Select option 9 from the menu. (Note: older versions do not include option 9 in the list)
 2. Once option 9 has been selected, the command window will close and a GUI will pop up.
 
    ![MarineGEO circle logo](https://raw.githubusercontent.com/smoke-wolf/GHPM_Resources/main/github/gui/main/Screen%20Shot%202023-02-18%20at%2012.43.15%20PM%20copy.png "MarineGEO logo")
@@ -46,12 +46,12 @@ To install from the command line, follow these steps:
 
    ![MarineGEO circle logo](https://raw.githubusercontent.com/smoke-wolf/GHPM_Resources/main/github/CommandLineInstaller/Installer/Screen%20Shot%202023-02-18%20at%2011.43.12%20AM.png "MarineGEO logo")
    
-4. This gives displays the succsess of the installation. 
+4. This gives displays the success of the installation. 
 
 
 ### **Installing from the Command Line Connection**
 
-Arguably the easiest way to install a GitHub package is simply open a command prompt window, or terminal window and enter `gh -I https://github.com/someone/something.git`. 
+Arguably the easiest way to install a GitHub package is simply to open a command prompt window, or terminal window and enter `gh -I https://github.com/someone/something.git`. 
 
 This command can now be broken down into the following:
 
