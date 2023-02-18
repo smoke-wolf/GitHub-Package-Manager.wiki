@@ -47,3 +47,22 @@ To install from the command line, follow these steps:
    ![MarineGEO circle logo](https://raw.githubusercontent.com/smoke-wolf/GHPM_Resources/main/github/CommandLineInstaller/Installer/Screen%20Shot%202023-02-18%20at%2011.43.12%20AM.png "MarineGEO logo")
    
 4. This gives displays the succsess of the installation. 
+
+
+### **Installing from the Command Line Connection**
+
+Arguably the easiest way to install a GitHub package is simply open a command prompt window, or terminal window and enter `gh -I https://github.com/someone/something.git`. 
+
+This command can now be broken down into the following:
+
+- `gh` -> calls the Command Line Connection
+- `-I` -> specifies the **Install** function
+- `https://github.com/someone/something.git` -> the repository being installed.
+
+Once the command has been run, you will be prompted with an interface that looks much like the following:
+
+![MarineGEO circle logo](https://raw.githubusercontent.com/smoke-wolf/GHPM_Resources/main/github/CommandLineInstaller/Installer/Screen%20Shot%202023-02-18%20at%2011.43.12%20AM.png "MarineGEO logo")
+
+*Note: You can change the [arguments](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/Command-Line-Connection#functions)*
+
+
