@@ -1,7 +1,7 @@
 ## Installing GHPM On Windows
 
 ### Windows *v1.4.4*
-	git clone -b v1.4.1 https://github.com/smoke-wolf/GitHubPackageManager-W.git
+	git clone -b v1.4.1 https://github.com/smoke-wolf/GitHubPackageManager.git
 	cd GithubPackageManager-W
 	python3 Start.py
 	
