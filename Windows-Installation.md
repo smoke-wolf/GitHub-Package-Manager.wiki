@@ -2,7 +2,7 @@
 
 ### Windows *v1.4.4*
 	git clone -b v1.4.1 https://github.com/smoke-wolf/GitHub-Package-Manager.git
-	cd GithubPackageManager
+	cd Github-Package-Manager
 	python3 Start.py
 	
 ```mermaid
