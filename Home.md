@@ -11,5 +11,4 @@ An overview of different features and how to use them.
  2. [Installing](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/Installation)
  3. [Activating](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/Activation) 
  4. [Uninstall](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/Uninstall)
- 5. Settings Usage
- 6. [Updating](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/Updating)
+ 5. [Updating](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/Updating)
