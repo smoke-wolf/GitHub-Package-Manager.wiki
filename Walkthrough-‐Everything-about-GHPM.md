@@ -2,12 +2,14 @@
 
  **Main app window**![Screenshot](https://github.com/smoke-wolf/GitHub-Package-Manager/blob/INFO/Screen%20Shot%202023-08-24%20at%206.52.15%20PM(2).jpg?raw=true)
  
-## [1]
+ 
+
+## [1] - INFO
 The Information window where I will be publishing the change notes on each update.
 
 I plan on implementing a few new features to it in the future, stay posted!
   
- ## [2]
+ ## [2] - SETTINGS
  The Settings Function Includes a number of features that are quite beneficial to the apps experience. 
  ![](https://github.com/smoke-wolf/GitHub-Package-Manager/blob/INFO/Screen%20Shot%202023-08-25%20at%2011.05.13%20AM.png?raw=true)
 ### Features:
@@ -26,13 +28,13 @@ Enables or Disables the automatic update check
 **Advanced Logging**
 Coming out soon
 
-## [3]
+## [3] - INSTALL
 
 1.  Begin by specifying the Git repository you wish to access, or alternatively, designate a folder for connection.
     
 2.  Upon hitting the "Submit" button, a list of files will be presented to you. If the repository's readme includes guidance on an entrypoint file (the initial file to execute), please select the indicated entrypoint file. If not, you may need to undertake a manual project setup, in which case you should choose the "Advanced Installation" option.
 
-## [4]
+## [4] - ACTIVATE
 Once you have successfully downloaded a repository using the Installer, it will be accessible within the Activator. If it was a repository that was installed it will be under the first layer '**GitHub**' . If however you connected a local directory you will find it located in the second layer of the Activator interface '**Local**'. Finally, if it was a repository installed through an advanced installation you will find it located in the third layer of the Activator interface '**Advanced GitHub Applications**'.
 
 ### GitHub Features:
@@ -44,34 +46,33 @@ After you have downloaded and installed a repository using the GHPM client, ther
     
 3.  **Launch**: Use the "Launch" feature to initiate the loaded application. This allows you to run the software or application you've downloaded and installed directly from the GHPM client.
 
-## [5]
+## [5] - UNINSTALL
 
 Uninstalling is a straightforward process that involves selecting the downloaded repository and confirming the uninstall action. This action will effectively remove all files and components associated with the downloaded project, providing a clean and complete removal.
-
-## [6]
+## [6] - COMMAND LINE
 
 The Command Line offers users encountering bugs access to lower-level functionalities of the project. It is also invaluable for debugging, providing users with comprehensive overviews of logs and events in the backend.
 
-## [7]
+## [7] - UPDATE LOCAAL
 
 This action enables users to install repositories previously downloaded through their web browser.
 
-## [8]
+## [8] - START SERVER
 
 Initiate a connection to the browser and accept incoming requests for installations. This feature allows users to conveniently download repositories through their browser's user interface.
 
-## [9]
+## [9] - KILL SERVER
 
 Terminate the connection from the GHPM client to the browser by truncating the connection and no longer accepting incoming requests.
 
-## [10]
+## [10] - UPDATE
 
 Update the GHPM client directly from the user interface. Please note that this feature is still under development. Consider enabling **Automatic Updates** for an enhanced user experience.
 
-## [11]
+## [11] - GIT LIST
 
 Effortlessly install any repositories listed; these options come from other GHPM project members or serve as optimizations for the client.
 
-## [12]
+## [12] - GHPM RECOMMENDED
 
 Engage with a continuously expanding library of repositories and software for experimentation and exploration. This element is currently in active development and holds a high priority. Expect more exciting features in the near future.
