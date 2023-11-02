@@ -19,6 +19,7 @@ Some elements of the list are out of date, or were from legacy version. They sti
 This New feature makes providing assistance quite easy. If you as the user run into any issues, reach out to me on discord and then send logs.
 
 **Push Logs**
+## opt-out
 This function offers users the flexibility to control their participation in analytics and error logging. Users can modify this preference at any time. It's important to note that, in compliance with the Terms of Service for the official release, data related to login and downloads is collected, as these are integral to the core functionality of the application. Additionally, initial user information is integrated into the GHPM Account Framework (AF), which mandates Username and Password authentication, along with the inclusion of an email address for enhanced security measures.
 
 **Auto Update**
