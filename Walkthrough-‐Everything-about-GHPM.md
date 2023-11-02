@@ -19,11 +19,12 @@ Some elements of the list are out of date, or were from legacy version. They sti
 This New feature makes providing assistance quite easy. If you as the user run into any issues, reach out to me on discord and then send logs.
 
 **Push Logs**
-Turns on or off the ability to send error logs
+This function offers users the flexibility to control their participation in analytics and error logging. Users can modify this preference at any time. It's important to note that, in compliance with the Terms of Service for the official release, data related to login and downloads is collected, as these are integral to the core functionality of the application. Additionally, initial user information is integrated into the GHPM Account Framework (AF), which mandates Username and Password authentication, along with the inclusion of an email address for enhanced security measures.
 
 **Auto Update**
 Enables or Disables the automatic update check
 (Keep on for best experience) 
+
 
 **Advanced Logging**
 Coming out soon
@@ -75,4 +76,6 @@ Effortlessly install any repositories listed; these options come from other GHPM
 
 ## [12] - GHPM RECOMMENDED
 
-Engage with a continuously expanding library of repositories and software for experimentation and exploration. This element is currently in active development and holds a high priority. Expect more exciting features in the near future.
+The "GHPM RECOMMENDED" feature is your gateway to a dynamically evolving library of repositories and software. It's designed to be a playground for experimentation and exploration, where you can discover new projects, tools, and software that align with your interests and needs.
+
+Currently, this element is at the forefront of our development efforts, holding a high priority on our roadmap. We're committed to delivering a feature that not only suggests but also curates a wide array of projects, ensuring you have access to the most exciting and relevant options. We believe in the power of community-driven recommendations, and GHPM RECOMMENDED embodies this spirit.
