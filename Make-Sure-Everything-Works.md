@@ -4,7 +4,7 @@ Hey there! This page is supposed to help you fix any of those small bugs that mi
 
 | Common Issues | Solutions |
 | --- | --- |
-| Illegal string literal: Invalid string literal | Check that your `User.UserPrifle.SourceDirectory` is in the following form `C:user\\this\\that\\GitHub-Package-Manger\\` |
+| Illegal string literal: Invalid string literal | Check that your `User.UserPrifle.SourceDirectory` is in the following form `C:user\\this\\that\\GitHub-Package-Manger\\` then remove the 'C:' |
 | Unable to install CLC | This issue cannot be fixed within the command line as it is a multistep process. However, this may be updated in the future. (*refer to @1*) |
 | Anything else | Any other issues should be opened in the `Issues` field. |
 
