@@ -2,7 +2,7 @@ What we do 🌠
 =============
 
 > [!IMPORTANT]\
-> The biggest change: Windows support is now available!
+> The biggest change: Windows support is now available! Please report errors [here](https://hello2022isthe3nd.000webhostapp.com/errror_reporter.html)
 
 GHPM was developed to address various challenges encountered by GitHub users. We achieve this by focusing on the client side of the GitHub interface. Instead of using the standard `git clone` command, we leverage the Git framework to ensure a standardized and efficient repository download process. Upon successfully obtaining the repository, our system offers invaluable support for building and configuring it through our integrated Dependency Manager (DM) and, most notably, our Entry Point Detection (EPD) feature.
 
@@ -31,7 +31,7 @@ Make sure to check back here for updates or [join the Discord server](https://di
 
  
 > [!NOTE]\
-> Please raise an issue. If any errors are occurring, it will significantly improve our response times. thumbs_up:
+> Please [Raise an issue](https://hello2022isthe3nd.000webhostapp.com/errror_reporter.html). If any errors are occurring, it will significantly improve our response times. thumbs_up:
 
 1.  **Upload Listing Feature**
 
