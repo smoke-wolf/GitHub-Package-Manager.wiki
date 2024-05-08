@@ -419,3 +419,69 @@ Our package manager has been functional for over a year due to diligent work and
 	- U: Check if all subdirs have been processed.
 	- V: If all subdirs have been processed, print a message and end the process.
 	- W: End of the process.
+
+## Connect Server for ui
+
+
+    subgraph "Start"
+        A[Start] --> B{Push Analytics}
+    end
+
+    subgraph "Push Analytics"
+        B --> C{Generate UUID}
+        C --> D{Push Analytics Data}
+    end
+
+    subgraph "Generate UUID"
+        C --> E[Generate UUID]
+    end
+
+    subgraph "Push Analytics Data"
+        D --> F[Check Internet Connection]
+        F --> G{Import System.Drive.Errors_Events.EventMan}
+        G --> H{GUI Event}
+    end
+
+    subgraph "Check Internet Connection"
+        F --> I[Check Internet Connection]
+    end
+
+    subgraph "GUI Event"
+        H --> J[Check for Current Function]
+        J --> K[Start Server]
+        K --> L[Change Directory]
+        L --> M[Start Node Process]
+        M --> N[Show Success Message]
+    end
+
+    %% Start
+    %% Start the process by pushing analytics data
+
+    %% Push Analytics
+    %% Generate UUID and push analytics data
+
+    %% Generate UUID
+    %% Generate a unique identifier for analytics tracking
+
+    %% Push Analytics Data
+    %% Check internet connection, import required module, and trigger GUI event
+
+    %% Check Internet Connection
+    %% Check if the device has an active internet connection
+
+    %% GUI Event
+    %% Check for the current function, start the server, change directory, start the node process, and show success message
+
+    subgraph "Functions"
+        N --> O{Handle Exceptions}
+        O --> P{Show Error Message}
+    end
+
+    %% Handle Exceptions
+    %% Handle any exceptions that occur during the process
+
+    %% Show Error Message
+    %% Display an error message to the user if an exception occurs
+
+## Activating Installed modules
+More info on this can be found at the following link: [here](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/Program-%E2%80%90-Activate)
