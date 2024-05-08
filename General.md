@@ -1,54 +1,104 @@
+What we do 🌠
+=============
 
-## What Is GHPM?
-**GHPM**  is a package manager for GitHub, it effectively manages GitHub packages and local directories and file paths.  **GHPM**  uses strategic logic to install packages with the intent of organising, compiling, and recalling in the future. Packages downloaded are passed through our system to allow for the most user-friendly interface, whereafter the downloaded package can be compiled with minimal struggle. Requirements and other prereqs are handled automatically through GitHub Installations to mitigate preventable exits and errors.
+> [!IMPORTANT]\
+> The biggest change: Windows support is now available!
 
-GHPM stands unparalleled to other currently available GitHub PMs, with the primary differentiating feature being the seamlessly user-free installation of applications and projects. With GHPM, all packages are handled with intent and are contained to allow for simple execution in future instances. Other package managers such as  _**Huber**_  which handles and lists installed packages still have fundamental limitations such as using free installation on large ranges of applications.
+GHPM was developed to address various challenges encountered by GitHub users. We achieve this by focusing on the client side of the GitHub interface. Instead of using the standard `git clone` command, we leverage the Git framework to ensure a standardized and efficient repository download process. Upon successfully obtaining the repository, our system offers invaluable support for building and configuring it through our integrated Dependency Manager (DM) and, most notably, our Entry Point Detection (EPD) feature.
 
-This project  _used_  to be the most lightweight gh Manager available. Not only that, it is the first manager to allow for cross-instance reference of programs rather.
+After a successful installation, we continue to guide users in managing and modifying their installation profiles, including updates and reinstalls. The EPD process empowers users to swiftly create and execute applications within a controlled environment, supporting a wide array of commonly used programming languages. Furthermore, our DM is in the process of expanding to incorporate multi-language support, enhancing its versatility.
 
-_You now have access to the GUI, currently it is only available through the Function List. However, it will be linked to a separate repository._
+While GHPM is made up of a small inner core, mainly led by **Smoke-Wolf**, we are quick to incorporate any needed improvements and bug fixes.
 
-# Features 1.3.4
+Thus far, we have upheld a stable application with support and an active development team. However, we welcome new members to join and provide their skills to improve the experience for everyone.
 
--   [->] Cross Version Support  _Post v1.2.4_
-- [->] Windows Versions
-- [->] Open Source
-- [->] Incredibly detailed [documentation](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/GHPM)
--   [->] Systematic Application Scraping
--   [->] Password Reset & Account flexibility
--   [->] Structures and Skeletons (_Allow Compileable Application_)
--   [->] Install Packages Through GitHub [!]  _Note Requires GitClone_
--   [->] Link Local Directories To Package
--   [->] Embedded DataLogic Prevents Cross UU?D (_User / Device_)
--   [->] Beta Data Lock // Encrypted Storage
--   [->] Intuitive Configurations Search Package For Potential Launch Scripts
--   [->] Install Complex Applications And Packages
--   [->] Automatic Requirements Installation For Git Packages [!]_Note Requires pip_
--   [->] Comprehensive Event Tracking [!]_Note Saved To System/Cache/System/ErrorLog_
--   [->] Fluid Package Launches Using Launch Commands Configured Through Installation
--   [->] Seamless Uninstallation For GitHub Installs And Local Imports  _Note Deletes Directory_
--   [->] Salt & Hash-Based Encryption For Passwords
--   [->] Direct Cache Editing And Altering
--   [->] Control System Settings And Personalization
--   [->] All Of The Previous Are Now Doable Through The GUI
+We are actively reviewing and monitoring suggestions and feedback; please provide any information on issues and inconveniences.
+-------------------------------------------------------------------------------------------------------------------------------
 
+GHPM has been improving GitHub users' experience of the application for a while now, roughly since December 2022.
 
-## Goals & To Do 
+We have made several changes throughout the last few weeks. A number of these changes are rather important for you to take note of.
 
-1.  SHA256 for files related to updates
-2. Cross-Platform Compatability *Requires Windows Update*
-3.  Logging and Monitoring (*Solve Errors Intuitivly*)
-4.  API account connection and development
-5.  Add Third Party Integration
-6.  Update Installed Repos
-7.  Install APK & DMG Applications
-8.  Handle requirements within Local Installations
-9.  Reconfigure File Security / Storage with *pyminizip*
-10. Patch Null Install / Failed Cleanup for Installations 
+To catch up on recent events and download the most recent secure version, head over [here]([https://ghpm.vercel.app/download](https://smoke-wolf.vercel.app/ghpm_download.html)).
 
-### Complete -v1.3.4
-1. Allow Separate Profiles (*Profile Locking Built-In*)
-2. Create GUI (*v1.1.0*)
-3. Smoothen Interfaces & Tidy Code (*Patches and Corrections*)
-4. automatic file additions with new versions (*Version Updates facilitate new data*)
-5. Add Better Listing Features (*Patched in GUI*)
+* * * * *
+
+There are several goals we hope to achieve in the coming weeks. There will be a new look coming to GHPM, with some added OS support!
+
+Make sure to check back here for updates or [join the Discord server](https://discord.gg/h8mzeuFBjF)!
+
+* * * * *
+
+ 
+> [!NOTE]\
+> Please raise an issue. If any errors are occurring, it will significantly improve our response times. thumbs_up:
+
+1.  **Upload Listing Feature**
+
+    -   Authenticated GHPM users now have the ability to create customized listings [1].
+2.  **Improved Recommendation Algorithm**
+
+    -   Enjoy personalized listing suggestions based on your viewing history. Further segmentation enhancements are on the horizon [2].
+3.  **Member Benefits**
+
+    -   Official members on [GHPM]([https://ghpm.vercel.app/](https://smoke-wolf.vercel.app/ghpm_download.html)) now have access to review features to assess downloads and package usage [3].
+
+    -   The website has been revamped, primarily designed by SyntaxError. Check it out [here]([https://ghpm.vercel.app/](https://smoke-wolf.vercel.app/ghpm_download.html)).
+
+    -   Windows Support (we've added significant support for the first-use protocol, as it has had issues *and still may*)
+
+        -   However, the core functionality works completely without any issues.
+            -   The worst comes to the worst. edit a few strings in the user profile to get it working.
+    -   Connections to the GHPM online network
+
+        -   Listings
+        -   Event Tracking
+        -   Faster issue support
+    -   Smoother and faster response times for elements and functions
+
+        -   Event processing to x < 0.1 of a second (run through MPS)
+            -   multi-process systems
+    -   Hugely improved development and versioning frameworks
+
+        -   You'll get some cool perks relating to version swapping and transferring.
+    -   Non-git-dependent architecture
+
+        -   This is huge for the following:
+            -   BetterGitClone (**BGC**) provides some dope benefits to `git clone.`
+                -   `gi {repo}`
+                -   It is written in under 150 lines of code.
+                    -   It is only dependent on the requests library and could easily be swapped to only rely on curl.
+                    -   It allows for automatic branch selection (it'll ask you what branch).
+                        -   Commit selection (allow a maximum of 30 *potentially more*) versions to select and download.
+        -   ***Note: Currently, the Branch Selection and Commit Section have not been integrated and will be soon.***
+            -   A URL will be provided for the **BGC** project; however, as it is not yet publicly available, it cannot be completely integrated with GHPM.
+                -   Currently, it will give users the option to use it or git clone; if they use BGC, it will do the equivalent of a base clone into the main branch on the most recent commit.
+4.  **Backend Improvements**
+
+    -   Efficiencies were introduced in various areas, including GHPM ads.
+        -   The Subtle Boost Algorithm (SBA) was introduced for targeted ad boosts aligned with user interests.
+        -   The Obvious Boost Ads (OBA) framework expanded, offering more templates for diverse ad styles.
+    -   Enhanced listing capabilities for different user tiers:
+        -   Default users have no upload limits but cannot add additional data or re-upload existing repositories.
+        -   Paid users gain access to extra data for ads.
+        -   Partners and contributors can apply for color-enhanced articles, boosting their reputation and appeal.
+5.  **Account Management**
+
+    -   Users can now perform account actions within the webapp via the [Account Settings](https://smoke-wolf.vercel.app/gpm/accountsettings.html) page.
+    -   Actions include account deletion, deleting uploaded listings, and more.
+6.  **Security Enhancements**
+
+    -   Backend rewriting is ongoing for improved security. Stay tuned for further updates.
+    -   Token session timeouts and IP locking were implemented as added security measures.
+
+### Backend Updates Summary:
+
+-   **Recommendation Algorithm**: Personalized suggestions are implemented.
+-   **Git Listings Security**:
+    -   Protection against profanity and malicious links.
+-   **Account Security**:
+    -   Enhanced token authentication and username uniqueness.
+-   **Token Management**:
+    -   Refresh rates are optimized for better security and session management.\
+        Stay tuned for more updates! 🚀
+
