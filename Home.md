@@ -1,16 +1,15 @@
+
 ## Welcome Traveler!
-**:yellow_circle: NOTICE: SOME INFORMATION IS OUTDATE :yellow_circle:**
+As the gravity of this project has grown, containing all the relevant information in a single README as gotten more & more challenging. 
 
-We hope your installation of GHPM was smooth and uneventful. 
-However, we are aware that sometimes those nasty bugs pop up in installations, and we want to prevent as many as we can. So on the offchance you encountered any issues with your installation or program. Head to this page first [Making Sure Everything Works](Make%20Sure%20Everything%20Works)
+This wiki has pages on all relevant topics, it has been updated to be as accurate as possible, all information will be denoted par its version. 
 
-If you want to know more about what the project is about, take a look at the [mainpage](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/General). 
-
-## Explanations & Tutorials
-An overview of different features and how to use them.
-
- 1. [Command Line Configuration](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/Command-Line-Connection)
- 2. [Installing](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/Installation)
- 3. [Activating](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/Activation) 
- 4. [Uninstall](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/Uninstall)
- 5. [Updating](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/Updating)
+### Please follow the following links for each case:
+1. If you are looking at release notes for the newest version ***A-NOTES***
+2.  If you need help with troubleshooting an installation problem ***A-FIRST-USE***
+3. If you want to configure the shortcut for the app **[Command Line Configuration](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/Command-Line-Connection)** 
+ 4. If you want to learn how to use the installer feature in the app. **[Installing](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/Installation)**
+ 5. This will go through the steps of activating the installed packages. **[Activating](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/Activation)** 
+ 6. Learn how to uninstalled packages. **[Uninstall](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/Uninstall)**
+ 7. How do you. update the application? **[Updating](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/Updating)**
+ 8.  If you are a developer thinking about contributing, please read the following page to get a better understanding of how this app functions. This is a low level breakdown of the functionings. **[start here](https://github.com/smoke-wolf/GitHub-Package-Manager/wiki/Thinking-About-Contributing%3F)**
